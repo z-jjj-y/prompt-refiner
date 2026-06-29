@@ -6,7 +6,31 @@ It preserves the user's intent, asks for material missing information, supports 
 
 ## Install
 
-Ask Codex to install the skill:
+The recommended installation method uses the cross-agent Skills CLI so future updates can be applied in place:
+
+```bash
+npx skills add z-jjj-y/prompt-refiner \
+  --skill prompt-refiner \
+  --global \
+  --agent codex \
+  --yes
+```
+
+Restart Codex after installation, then invoke the skill explicitly with `$prompt-refiner`.
+
+## Update
+
+After a new version is pushed to GitHub, update the installed skill with:
+
+```bash
+npx skills update prompt-refiner --global --yes
+```
+
+Restart Codex or start a new conversation after updating.
+
+## Codex Installer
+
+The built-in Codex installer can also perform the initial installation. Ask Codex:
 
 ```text
 Use skill-installer to install prompt-refiner from:
@@ -21,7 +45,7 @@ uv run ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github
   --path skills/prompt-refiner
 ```
 
-Restart Codex after installation, then invoke the skill explicitly with `$prompt-refiner`.
+The built-in installer does not overwrite an existing destination, so use the Skills CLI above when ongoing updates are required.
 
 ## Maintain
 
