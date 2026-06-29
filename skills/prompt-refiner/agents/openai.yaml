@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prompt Refiner"
+  short_description: "Clarify and improve requests without over-expanding"
+  default_prompt: "Use $prompt-refiner to normalize and lightly improve this request, then carry it out."
+
+policy:
+  allow_implicit_invocation: false
